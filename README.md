@@ -3689,7 +3689,7 @@ devin mcp add dice https://mcp.dice.com/mcp
 ```
 
 <details>
-<summary><b>Offhand AI</b>b>: install</summary>summary>
+<summary><b>Offhand AI</b>: install</summary>
 
 ```bash
 # Claude Code
@@ -3709,7 +3709,7 @@ codex mcp add offhand --url https://offhandapp.com/mcp
 }
 ```
 
-</details></summary></details>
+</details>
 
 
 </details>
