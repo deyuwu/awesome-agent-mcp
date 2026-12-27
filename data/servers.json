@@ -1333,7 +1333,9 @@
   "link": "https://www.useanvil.com/mcp/",
   "desc": "PDF filling, e-signatures and webforms.",
   "url": "https://mcp.useanvil.com",
-  "maint": "Official (Anvil)",  "auth": "OAuth",
+    "maint": "Official (Anvil)",
+  "auth": "OAuth",
+
  {
   "id": "offhand",
   "name": "Offhand AI",
@@ -1343,7 +1345,7 @@
   "url": "https://offhandapp.com/mcp",
   "maint": "Official (Offhand AI)",
   "auth": "OAuth"
- \},
+ },
  },
  {
   "id": "ipregistry",
